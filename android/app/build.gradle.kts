@@ -1,11 +1,21 @@
 plugins {
     id("com.android.application")
+<<<<<<< HEAD
+    // START: FlutterFire Configuration
+    id("com.google.gms.google-services")
+    // END: FlutterFire Configuration
+=======
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
 
 android {
+<<<<<<< HEAD
+    namespace = "com.example.flutter_application_12"
+=======
     namespace = "com.example.gtk_flutter"
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -16,7 +26,11 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+<<<<<<< HEAD
+        applicationId = "com.example.flutter_application_12"
+=======
         applicationId = "com.example.gtk_flutter"
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

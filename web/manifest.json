@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
+    "name": "flutter_application_12",
+    "short_name": "flutter_application_12",
+=======
     "name": "gtk_flutter",
     "short_name": "gtk_flutter",
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

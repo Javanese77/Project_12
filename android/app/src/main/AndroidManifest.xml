@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
+        android:label="flutter_application_12"
+=======
         android:label="gtk_flutter"
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

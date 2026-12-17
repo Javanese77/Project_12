@@ -7,7 +7,11 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
+<<<<<<< HEAD
+	<string>Flutter Application 12</string>
+=======
 	<string>Gtk Flutter</string>
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +19,11 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
+<<<<<<< HEAD
+	<string>flutter_application_12</string>
+=======
 	<string>gtk_flutter</string>
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

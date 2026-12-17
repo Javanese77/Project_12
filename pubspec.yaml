@@ -1,6 +1,11 @@
+<<<<<<< HEAD
+name: flutter_application_12
+description: "A new Flutter project."
+=======
 name: gtk_flutter
 description: "Get to know Firebase with Flutter"
 
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -20,7 +25,11 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
+<<<<<<< HEAD
+  sdk: ^3.13.4
+=======
   sdk: ^3.14.0
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -35,9 +44,20 @@ dependencies:
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
+<<<<<<< HEAD
+  cupertino_icons: ^1.0.8
+  cloud_firestore: ^7.3.0
+  firebase_auth: ^7.2.0
+  firebase_core: ^5.3.0
+  provider: ^6.1.6
+  firebase_ui_auth: ^4.0.0
+  google_fonts: ^9.0.0
+  go_router: ^18.2.1
+=======
   cupertino_icons: ^2.0.0
   google_fonts: ^9.0.0
   go_router: ^18.1.4
+>>>>>>> 19d36c07a75bf12394c31f5c21563a292a9ad0f2
 
 dev_dependencies:
   flutter_test:
